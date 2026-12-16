@@ -15,7 +15,7 @@ r2modman:
     dataFolderName: "SIGNALIS_Data"
     exeNames:
       - "SIGNALIS.exe"
-    packageLoader: "bepinex"
+    packageLoader: "melonloader"
     meta:
       displayName: "SIGNALIS"
       iconUrl: "signalis/signalis-cover-360x480.webp"
@@ -25,34 +25,50 @@ r2modman:
     gameSelectionDisplayMode: "visible"
     additionalSearchStrings: []
     installRules:
-      - route: "BepInEx/plugins"
+      - route: "Mods"
         isDefaultLocation: true
         defaultFileExtensions:
           - ".dll"
-        trackingMethod: "subdir"
+        trackingMethod: "state"
         subRoutes: []
-      - route: "BepInEx/core"
-        isDefaultLocation: false
-        defaultFileExtensions: []
-        trackingMethod: "subdir"
-        subRoutes: []
-      - route: "BepInEx/patchers"
-        isDefaultLocation: false
-        defaultFileExtensions: []
-        trackingMethod: "subdir"
-        subRoutes: []
-      - route: "BepInEx/monomod"
+      - route: "Plugins"
         isDefaultLocation: false
         defaultFileExtensions:
-          - ".mm.dll"
-        trackingMethod: "subdir"
+          - ".plugin.dll"
+        trackingMethod: "state"
         subRoutes: []
-      - route: "BepInEx/config"
+      - route: "UserLibs"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".lib.dll"
+        trackingMethod: "state"
+        subRoutes: []
+      - route: "MelonLoader"
         isDefaultLocation: false
         defaultFileExtensions: []
-        trackingMethod: "none"
+        trackingMethod: "state"
+        subRoutes:
+          - route: "Managed"
+            isDefaultLocation: false
+            defaultFileExtensions:
+              - ".managed.dll"
+            trackingMethod: "state"
+            subRoutes: []
+          - route: "Libs"
+            isDefaultLocation: false
+            defaultFileExtensions: []
+            trackingMethod: "state"
+            subRoutes: []
+      - route: "UserData"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "state"
         subRoutes: []
-    relativeFileExclusions: null
+    relativeFileExclusions:
+      - "manifest.json"
+      - "icon.png"
+      - "README.md"
+      - "LICENCE"
 thunderstore:
   displayName: "SIGNALIS"
   listed: true
@@ -102,6 +118,4 @@ thunderstore:
       name: "Modpacks"
       requireCategories:
         - "modpacks"
-  autolistPackageIds:
-    - "BepInEx-BepInExPack_IL2CPP"
   shortDescription: "A classic survival horror experience set in a dystopian future where humanity has uncovered a dark secret. Unravel a cosmic mystery, escape terrifying creatures, and scavenge an off-world government facility as Elster, a technician Replika searching for her lost dreams."
