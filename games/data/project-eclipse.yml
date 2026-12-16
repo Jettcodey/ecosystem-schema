@@ -9,7 +9,7 @@ distributions:
 r2modman: null
 thunderstore:
   displayName: "Project Eclipse"
-  listed: true
+  listed: false
   meta:
     icon: "project-eclipse/project-eclipse-icon-192x192.webp"
     cover: "project-eclipse/project-eclipse-cover-360x480.webp"

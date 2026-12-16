@@ -30,6 +30,8 @@ thunderstore:
       label: "Audio"
     ai-generated:
       label: "AI Generated"
+    assets:
+      label: "Assets"
   sections:
     mods:
       name: "Mods"

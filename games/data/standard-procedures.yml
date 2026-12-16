@@ -1,0 +1,42 @@
+uuid: "2a0f5307-8bc7-4eb3-90bd-672069fc1f89"
+label: "standard-procedures"
+meta:
+  displayName: "Standard Procedures"
+  iconUrl: "standard-procedures/standard-procedures-cover-360x480.webp"
+distributions:
+  - platform: "steam"
+    identifier: "3585490"
+r2modman: null
+thunderstore:
+  displayName: "Standard Procedures"
+  listed: true
+  meta:
+    icon: "standard-procedures/standard-procedures-icon-192x192.webp"
+    cover: "standard-procedures/standard-procedures-cover-360x480.webp"
+    background: "standard-procedures/standard-procedures-bg-1920x1080.webp"
+    hero: "standard-procedures/standard-procedures-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  shortDescription: "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically."

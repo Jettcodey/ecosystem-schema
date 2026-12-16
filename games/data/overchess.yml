@@ -1,0 +1,43 @@
+uuid: "13689c54-7d82-4efd-a7e1-19d4353057c9"
+label: "overchess"
+meta:
+  displayName: "OVERCHESS"
+  iconUrl: "overchess/overchess-cover-360x480.webp"
+distributions:
+  - platform: "steam"
+    identifier: "5606670"
+r2modman: null
+thunderstore:
+  displayName: "OVERCHESS"
+  listed: true
+  meta:
+    icon: "overchess/overchess-icon-192x192.webp"
+    cover: "overchess/overchess-cover-360x480.webp"
+    background: "overchess/overchess-bg-1920x1080.webp"
+    hero: "overchess/overchess-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  discordUrl: "https://discord.gg/u2JjwzR7Z2"
+  shortDescription: "You are a pawn in an endless but not always fair chess world. Enslave your enemies and turn them into slaves. Build your own army. On the path to glory you will face alcoholism, alligators and ludomania. Test your luck in OVERCHESS."

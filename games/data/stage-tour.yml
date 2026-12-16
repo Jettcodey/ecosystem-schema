@@ -1,0 +1,91 @@
+uuid: "24f0153c-43c8-4402-9663-92a4d72ea8c5"
+label: "stage-tour"
+meta:
+  displayName: "STAGE TOUR"
+  iconUrl: "stage-tour/stage-tour-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "4452700"
+      - platform: "xbox-game-pass"
+        identifier: "RedOctaneGames.StageTour"
+    steamFolderName: "STAGE TOUR"
+    dataFolderName: "StageTour_Data"
+    exeNames:
+      - "StageTour.exe"
+      - "StageTour"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "STAGE TOUR"
+      iconUrl: "stage-tour/stage-tour-cover-360x480.webp"
+    settingsIdentifier: "StageTour"
+    internalFolderName: "StageTour"
+    packageIndex: "https://thunderstore.io/c/stage-tour/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "STAGE TOUR"
+  listed: true
+  meta:
+    icon: "stage-tour/stage-tour-icon-192x192.webp"
+    cover: "stage-tour/stage-tour-cover-360x480.webp"
+    background: "stage-tour/stage-tour-bg-1920x1080.webp"
+    hero: "stage-tour/stage-tour-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack_IL2CPP"
+  shortDescription: "Build your band, hit the stage, and go on tour in Stage Tour, the next evolution of music rhythm games. Rock over 90 officially licensed tracks, unlock over 180 authentic Gibson®, Epiphone® and Kramer® guitars, and experience five game modes, including the all-new roguelite Tour Mode."

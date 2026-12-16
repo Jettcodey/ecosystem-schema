@@ -1,0 +1,90 @@
+uuid: "a75539aa-8fa0-45c1-9db0-1cedf2f96e9e"
+label: "isolated-inhale"
+meta:
+  displayName: "Isolated Inhale"
+  iconUrl: "isolated-inhale/isolated-inhale-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "other"
+        identifier: null
+    steamFolderName: "Isolated Inhale"
+    dataFolderName: "Isolated Inhale_Data"
+    exeNames:
+      - "Isolated Inhale.exe"
+      - "IsolatedInhale.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Isolated Inhale"
+      iconUrl: "isolated-inhale/isolated-inhale-cover-360x480.webp"
+    settingsIdentifier: "IsolatedInhale"
+    internalFolderName: "IsolatedInhale"
+    packageIndex: "https://thunderstore.io/c/isolated-inhale/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Isolated Inhale"
+  listed: true
+  meta:
+    icon: "isolated-inhale/isolated-inhale-icon-192x192.webp"
+    cover: "isolated-inhale/isolated-inhale-cover-360x480.webp"
+    background: "isolated-inhale/isolated-inhale-bg-1920x1080.webp"
+    hero: "isolated-inhale/isolated-inhale-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  discordUrl: "https://discord.gg/pQkbpDAvb6"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "You are a spaceship pilot in an abandoned sector. Your job is to complete tasks and service stations. In order to survive and reach the next destination, you need to monitor your ship and its systems during the flight."

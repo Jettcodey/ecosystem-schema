@@ -1,0 +1,43 @@
+uuid: "064bb67f-781d-4202-98a9-6bc553d534b2"
+label: "desktop-survivors-98"
+meta:
+  displayName: "Desktop Survivors 98"
+  iconUrl: "desktop-survivors-98/desktop-survivors-98-cover-360x480.webp"
+distributions:
+  - platform: "steam"
+    identifier: "3339780"
+r2modman: null
+thunderstore:
+  displayName: "Desktop Survivors 98"
+  listed: true
+  meta:
+    icon: "desktop-survivors-98/desktop-survivors-98-icon-192x192.webp"
+    cover: "desktop-survivors-98/desktop-survivors-98-cover-360x480.webp"
+    background: "desktop-survivors-98/desktop-survivors-98-bg-1920x1080.webp"
+    hero: "desktop-survivors-98/desktop-survivors-98-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  wikiUrl: "https://ostia27.github.io/mod98-docs/"
+  shortDescription: "Desktop Survivors 98 is a chaotic roguelite dungeon crawler that unfolds right on your Desktop. Your cursor becomes the hero as you explore new rooms, battle relentless waves of enemies, and collect powerful new weapons."

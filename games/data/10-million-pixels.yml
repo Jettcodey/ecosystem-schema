@@ -1,0 +1,88 @@
+uuid: "773b3333-00b5-4b66-a447-6d5ff597a971"
+label: "10-million-pixels"
+meta:
+  displayName: "10 Million Pixels"
+  iconUrl: "10-million-pixels/10-million-pixels-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "4738100"
+    steamFolderName: "10 Million Pixels"
+    dataFolderName: "10 Million Pixels_Data"
+    exeNames:
+      - "10 Million Pixels.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "10 Million Pixels"
+      iconUrl: "10-million-pixels/10-million-pixels-cover-360x480.webp"
+    settingsIdentifier: "10MillionPixels"
+    internalFolderName: "10MillionPixels"
+    packageIndex: "https://thunderstore.io/c/10-million-pixels/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "10 Million Pixels"
+  listed: true
+  meta:
+    icon: "10-million-pixels/10-million-pixels-icon-192x192.webp"
+    cover: "10-million-pixels/10-million-pixels-cover-360x480.webp"
+    background: "10-million-pixels/10-million-pixels-bg-1920x1080.webp"
+    hero: "10-million-pixels/10-million-pixels-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "Shoot bouncing balls through millions of pixels in search of the one Golden Pixel."

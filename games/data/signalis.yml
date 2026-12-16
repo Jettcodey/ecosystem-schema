@@ -1,0 +1,107 @@
+uuid: "068ae0bb-14df-4710-bc77-689e3daf35fe"
+label: "signalis"
+meta:
+  displayName: "SIGNALIS"
+  iconUrl: "signalis/signalis-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "1262350"
+      - platform: "xbox-game-pass"
+        identifier: "HumbleBundle.SIGNALIS"
+    steamFolderName: "SIGNALIS"
+    dataFolderName: "SIGNALIS_Data"
+    exeNames:
+      - "SIGNALIS.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "SIGNALIS"
+      iconUrl: "signalis/signalis-cover-360x480.webp"
+    settingsIdentifier: "Signalis"
+    internalFolderName: "Signalis"
+    packageIndex: "https://thunderstore.io/c/signalis/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "SIGNALIS"
+  listed: true
+  meta:
+    icon: "signalis/signalis-icon-192x192.webp"
+    cover: "signalis/signalis-cover-360x480.webp"
+    background: "signalis/signalis-bg-1920x1080.webp"
+    hero: "signalis/signalis-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    weapons:
+      label: "Weapons"
+    tweaks:
+      label: "Tweaks"
+    cosmetics:
+      label: "Cosmetics"
+    visual:
+      label: "Visual"
+    models:
+      label: "Models"
+    translations:
+      label: "Translations"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods (Excluding AI)"
+      excludeCategories:
+        - "modpacks"
+        - "ai-generated"
+    mods-including-ai:
+      name: "Mods (Including AI)"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack_IL2CPP"
+  shortDescription: "A classic survival horror experience set in a dystopian future where humanity has uncovered a dark secret. Unravel a cosmic mystery, escape terrifying creatures, and scavenge an off-world government facility as Elster, a technician Replika searching for her lost dreams."

@@ -39,5 +39,5 @@ thunderstore:
       name: "Modpacks"
       requireCategories:
         - "modpacks"
-  wikiUrl: "https://hackmd.io/fMDiGEJ9TBSjomuZZOgzNg"
+  wikiUrl: "https://github.com/JackandBeans/Snap64Recomp/blob/main/docs/MODS.md"
   shortDescription: "Native Windows, Linux, macOS and Android (beta) port of Pokémon Snap (N64) by static recompilation. Plays like the cartridge by default; every enhancement is opt-in. Bring your own dump; no game data is included."
