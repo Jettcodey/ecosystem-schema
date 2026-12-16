@@ -55,7 +55,7 @@ thunderstore:
         - "ai-generated"
         - "modpacks"
         - "bundles"
-    "content-packs"
+    "content-packs":
       name: "Content Packs"
       requireCategories:
         - "assets"
