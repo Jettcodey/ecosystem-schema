@@ -13,6 +13,8 @@ thunderstore:
     background: "bopl-battle/bopl-battle-bg-1920x1080.webp"
     hero: "bopl-battle/bopl-battle-bg-1920x620.webp"
   categories:
+    ai-generated:
+      label: "AI Generated"
     mods:
       label: "Mods"
     modpacks:
@@ -25,6 +27,14 @@ thunderstore:
       label: "Misc"
     audio:
       label: "Audio"
+    clientside:
+      label: "Client-side"
+    abilities:
+      label: "Abilities"
+    mod-menus:
+      label: "Mod Menus"
+    cosmetic:
+      label: "Cosmetic"
   sections:
     mods:
       name: "Mods"
