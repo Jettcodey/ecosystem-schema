@@ -1,0 +1,88 @@
+uuid: "8e845b25-02be-4cc3-8198-0a18f6ecf5e3"
+label: "scam-line"
+meta:
+  displayName: "Scam Line"
+  iconUrl: "scam-line/scam-line-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "2794590"
+    steamFolderName: "Scam Line"
+    dataFolderName: "Scam Line_Data"
+    exeNames:
+      - "Scam Line.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Scam Line"
+      iconUrl: "scam-line/scam-line-cover-360x480.webp"
+    settingsIdentifier: "ScamLine"
+    internalFolderName: "ScamLine"
+    packageIndex: "https://thunderstore.io/c/scam-line/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Scam Line"
+  listed: true
+  meta:
+    icon: "scam-line/scam-line-icon-192x192.webp"
+    cover: "scam-line/scam-line-cover-360x480.webp"
+    background: "scam-line/scam-line-bg-1920x1080.webp"
+    hero: "scam-line/scam-line-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "Scam Line is a 4–8 player social deception game where your party will face different challenges. Become a liar, a manipulator, a cheater, or find your own path to victory"

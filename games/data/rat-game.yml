@@ -1,0 +1,89 @@
+uuid: "1a2ad70d-65da-458a-9307-8071489a1b48"
+label: "rat-game"
+meta:
+  displayName: "Rat Game"
+  iconUrl: "rat-game/rat-game-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "3347910"
+    steamFolderName: "rat game"
+    dataFolderName: "Rat Game_Data"
+    exeNames:
+      - "Rat Game.exe"
+      - "Rat Game.app"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Rat Game"
+      iconUrl: "rat-game/rat-game-cover-360x480.webp"
+    settingsIdentifier: "RatGame"
+    internalFolderName: "RatGame"
+    packageIndex: "https://thunderstore.io/c/rat-game/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Rat Game"
+  listed: true
+  meta:
+    icon: "rat-game/rat-game-icon-192x192.webp"
+    cover: "rat-game/rat-game-cover-360x480.webp"
+    background: "rat-game/rat-game-bg-1920x1080.webp"
+    hero: "rat-game/rat-game-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "Asymmetrical horror comedy co-op for up to 8 players. Play either a pack of Rats trying to sabotage a restaurant, or the Chef determined to stop them."
